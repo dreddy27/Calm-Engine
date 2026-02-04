@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=800, initial-scale=1.0">
+  <title>Calm Engine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Calm Engine</h1>
+    <h2>Canvas Tests: Calm Through Constraint</h2>
+
+    <section class="test-section">
+      <h3>Test 1: Sigil Seed</h3>
+      <canvas id="canvas1" width="800" height="400"></canvas>
+      <div class="caption">
+        Rule: The sigil is a perfect circle - a repeatable, transformable form. Control: None (gentle breathing effect). Adjustment: Added slow opacity pulse for meditative focus.
+      </div>
+    </section>
+
+    <section class="test-section">
+      <h3>Test 2: Behavior Rule</h3>
+      <div class="slider-row">
+        <label for="speed2">Expansion Speed (sec):</label>
+        <input type="range" id="speed2" min="3" max="6" step="0.1" value="3">
+        <span id="speed2val">3.0</span>
+      </div>
+      <canvas id="canvas2" width="800" height="400"></canvas>
+      <div class="caption">
+        Rule: All ripples must expand over exactly 3–6 seconds and fade linearly to transparent. Control: Expansion speed slider. Adjustment: Added faint echo ripple and user speed control for deeper calm.
+      </div>
+    </section>
+
+    <section class="test-section">
+      <h3>Test 3: Gesture Language</h3>
+      <canvas id="canvas3" width="800" height="400"></canvas>
+      <div class="caption">
+        Rule: Click maps directly to ripple origin point. Maximum 8 simultaneous ripples enforced. Control: Mouse click position. Adjustment: Added 8-ripple limit to prevent visual chaos and maintain system restraint.
+      </div>
+    </section>
+
+    <section class="test-section">
+      <h3>Test 4: Atmosphere Constraint</h3>
+      <div class="slider-row">
+        <label for="period4">Pulse Period (sec):</label>
+        <input type="range" id="period4" min="4" max="8" step="0.1" value="4">
+        <span id="period4val">4.0</span>
+      </div>
+      <canvas id="canvas4" width="800" height="400"></canvas>
+      <div class="caption">
+        Rule: Blue-green gradient plus gentle pulse creates calm without visual noise. Control: Pulse period slider. Adjustment: Added second, out-of-phase pulsing circle and user period control for layered calm.
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
